@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Set-Content *)",
+      "PowerShell(Get-ChildItem \"D:\\\\AAA_website design\\\\rankchain-main\" -Force | Where-Object { $_.Name -ne \"rankchain-main\" -and $_.Name -ne \".claude\" } | Select-Object Name)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(Move-Item *)",
+      "PowerShell(Get-ChildItem \"D:\\\\AAA_website design\\\\rankchain-main\" -Force | Where-Object { $_.Name -ne \"rankchain-main\" -and $_.Name -ne \".claude\" } | Select-Object Name, PSIsContainer | Sort-Object PSIsContainer -Descending)"
+    ]
+  }
+}
